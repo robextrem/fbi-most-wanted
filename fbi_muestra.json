@@ -1,0 +1,46 @@
+{
+  "total": 5,
+  "page": 1,
+  "items": [
+    {
+      "title": "ELIAS RONDÓN VERA",
+      "description": "Se busca por fraude electrónico y robo de identidad agravado.",
+      "images": [],
+      "reward_text": "Recompensa de $50,000 USD por información que lleve a su captura.",
+      "warning_message": "SE CONSIDERA ARMADO Y PELIGROSO",
+      "status": "na"
+    },
+    {
+      "title": "MARCUS DEAN HALE",
+      "description": "Prófugo de la justicia federal por cargos de tráfico interestatal.",
+      "images": [],
+      "reward_text": null,
+      "warning_message": null,
+      "status": "captured"
+    },
+    {
+      "title": "SOFÍA ANDRADE LUNA",
+      "description": "Se busca por su presunta participación en una red de lavado de dinero.",
+      "images": [],
+      "reward_text": "Recompensa de $25,000 USD.",
+      "warning_message": "PUEDE INTENTAR HUIR DEL PAÍS",
+      "status": "na"
+    },
+    {
+      "title": "VIKTOR KAZIMIR NOVAK",
+      "description": "Se busca por ciberdelitos contra infraestructura crítica.",
+      "images": [],
+      "reward_text": null,
+      "warning_message": null,
+      "status": "captured"
+    },
+    {
+      "title": "RENATA CORDERO FUENTES",
+      "description": "Prófuga por cargos de contrabando y evasión federal.",
+      "images": [],
+      "reward_text": "Recompensa de $10,000 USD.",
+      "warning_message": null,
+      "status": "na"
+    }
+  ]
+}
